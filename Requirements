@@ -1,0 +1,21 @@
+# Core web framework for API endpoints
+fastapi>=0.111.0
+
+# ASGI server to run FastAPI applications
+uvicorn[standard]>=0.30.0
+
+# YAML parsing and configuration support
+pyyaml>=6.0.1
+
+# Data handling and numerical utilities (commonly used in ML/AI projects)
+numpy>=1.26.0
+
+# Optional: vector search / similarity (Chroma, FAISS or equivalent)
+chromadb>=0.5.0
+
+# Testing framework
+pytest>=8.2.0
+unittest-xml-reporting>=3.2.0
+
+# Type hints and static analysis helpers
+typing-extensions>=4.12.0
